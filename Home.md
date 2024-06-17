@@ -1,3 +1,3 @@
-Welcome to the 6xgames wiki!
+# Unblocked Games 6x | 6xgames.com
 
 [6X GAMES](https://6xgames.com/) is your destination for Unblocked Games 6x, for an unblocked gaming experience. As a leading online platform for unblocked games, we pride ourselves on offering a comprehensive selection of the very best titles, handpicked by our team. Our mission is simple: to provide a fast, seamless, and enjoyable gaming environment for enthusiasts of all ages.
